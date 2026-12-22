@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+<key>CFBundleIdentifier</key><string>io.github.j10czar.rmx750</string>
+<key>CFBundleIconFile</key><string>RMX750</string>
+<key>CFBundleName</key><string>RMX-750</string>
+<key>CFBundleExecutable</key><string>RMX750</string>
+<key>CFBundlePackageType</key><string>APPL</string>
+<key>CFBundleShortVersionString</key><string>0.1.2</string>
+<key>CFBundleVersion</key><string>2</string>
+<key>LSMinimumSystemVersion</key><string>14.0</string>
+<key>NSHighResolutionCapable</key><true/>
+<key>NSMicrophoneUsageDescription</key><string>Estimate tempo from the input you select in Auto mode. Audio stays on this Mac.</string>
+<key>NSAudioCaptureUsageDescription</key><string>Estimate tempo from other apps on this Mac.</string>
+<key>NSLocalNetworkUsageDescription</key><string>Listen for player beat and tempo status packets in Link mode.</string>
+</dict></plist>
